@@ -49,7 +49,7 @@ Ici, on parle de performance et de maintenabilité à long terme.
 - **Amélioration** : `RTK Query`, `React Query`, ou `SWR` permettent de gérer les appels API avec un cache natif, de la pagination, des mutations, etc.
 - **Importance** : Diminue les duplications, améliore la fiabilité et booste les performances.
 
-#### 8. **Refactorisation du design (non responsive, non accessible, désorganisé)**
-- **Problème** : Le design semble fait sans système de style clair ni standard (taille, couleur, espacement, responsive...).
+#### 8. **Refactorisation du design
+- **Problème** : Le design semble fait sans système de style clair ni standard (taille, couleur, espacement...).
 - **Amélioration** : Créer un design system ou utiliser une lib avec un thème configurable (tokens, dark/light mode, etc.).
 - **Importance** : Améliore l’accessibilité, le rendu multi-écran, et l’image globale du produit.
