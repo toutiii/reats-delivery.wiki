@@ -53,8 +53,3 @@ Ici, on parle de performance et de maintenabilité à long terme.
 - **Problème** : Le design semble fait sans système de style clair ni standard (taille, couleur, espacement, responsive...).
 - **Amélioration** : Créer un design system ou utiliser une lib avec un thème configurable (tokens, dark/light mode, etc.).
 - **Importance** : Améliore l’accessibilité, le rendu multi-écran, et l’image globale du produit.
-
-#### 9. **Optimisation et refactorisation globale du code**
-- **Problème** : Le code est probablement dupliqué, peu lisible, mal organisé.
-- **Amélioration** : Refactorer en composants réutilisables, décomposer la logique métier, suivre les bonnes pratiques de structure de fichiers.
-- **Importance** : Favorise la scalabilité et la rapidité de développement futur.
